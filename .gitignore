@@ -1,0 +1,39 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# Virtual environments
+venv/
+env/
+.venv/
+
+# Face recognition trained model & samples (personal data)
+Face recognition/samples/
+Face recognition/trainer/trainer.yml
+
+# Screenshots
+screenshot_*.png
+
+# To-do list (personal)
+data.txt
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Secrets / credentials
+.env
+*.env
